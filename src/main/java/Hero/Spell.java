@@ -1,7 +1,7 @@
 package Hero;
 
 public interface Spell {
-    void cast(Hero target);
+    void cast();
     int manaCost();
     int cooldown();
 }

@@ -3,7 +3,7 @@ package Hero;
 public class SingleTargetNuke implements Spell{
     @Override
     public void cast(Hero target) {
-        IO.println("You just used your spell on the Hero {Hero}!");
+        IO.println("You just used your spell on the Hero " + target + "!");
     }
     @Override
     public int manaCost() {

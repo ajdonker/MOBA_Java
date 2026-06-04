@@ -6,4 +6,5 @@ public interface Hero {
     void useItem();
     int getHealth();
     int getMana();
+    int getAttackDamage();
 }

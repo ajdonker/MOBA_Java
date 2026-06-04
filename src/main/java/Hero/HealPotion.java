@@ -1,4 +1,8 @@
 package Hero;
 
-public class HealPotion {
+public class HealPotion implements Item{
+    @Override
+    public void useItem() {
+        IO.println("Heal Potion used!");
+    }
 }
